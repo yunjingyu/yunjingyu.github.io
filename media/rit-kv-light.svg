@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 124" width="456" height="124" role="img" aria-label="RiT-KV">
+<title>RiT-KV</title>
+<defs>
+  <linearGradient id="pages" x1="0" y1="0" x2=".78" y2="1">
+    <stop stop-color="#8d82ff"/><stop offset="1" stop-color="#5145c7"/>
+  </linearGradient>
+  <linearGradient id="anchor" x1="0" y1="0" x2="1" y2=".6">
+    <stop stop-color="#3be4d6"/><stop offset="1" stop-color="#2488ed"/>
+  </linearGradient>
+</defs>
+<g transform="translate(6 7)">
+  <path fill="url(#pages)" d="M0 40 54 9 108 40 54 71ZM0 49 49 77V91L0 63ZM59 77 108 49V63L59 91Z"/>
+  <path fill="url(#anchor)" d="M0 72 49 100V112L0 84ZM59 100 108 72V84L59 112Z"/>
+  <path fill="#242656" d="M19 40 54 20 89 40 54 60Z"/>
+  <path fill="#77f6e3" d="M36 40 54 30 72 40 54 50Z"/>
+</g>
+<g transform="translate(146 31) skewX(-6)" fill="#142334" fill-rule="evenodd">
+  <path d="M0 63V0H30C46 0 54 8 54 21Q54 35 41 40L57 63H38L25 43H16V63ZM16 13V30H28Q38 30 38 21.5Q38 13 28 13Z"/>
+  <path d="M64 17H79V63H64ZM86 0H139V14H121V63H104V14H86Z"/>
+  <rect x="64" y="-2" width="15" height="13" rx="3" fill="#6446c8"/>
+  <path fill="#6446c8" d="M141 28H166V40H141Z"/>
+  <path d="M176 0H193V25L213 0H233L208 30 234 63H213L193 36V63H176ZM233 0H251L265 43 279 0H297L274 63H255Z"/>
+</g></svg>

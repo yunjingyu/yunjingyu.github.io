@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>BaireDon Labs</title><meta content="BaireDon Labs · 모델 성능과 벤치마크" name="description"/>
+<link href="/mark.svg" rel="icon" type="image/svg+xml"/><link href="/" hreflang="en" rel="alternate"/><link href="/ko/" hreflang="ko" rel="alternate"/>
+<link as="font" crossorigin="" href="/fonts/source-serif-4.woff2" rel="preload" type="font/woff2"/>
+<link href="/style.css" rel="stylesheet"/><script defer="" src="/ui.js"></script></head>
+<body><a class="skip" href="#content">본문 바로가기</a><div class="wrap">
+<header><a class="brand" href="/ko/"><svg aria-hidden="true" height="29" viewbox="0 0 36 32" width="32"><path d="M9 2H20L13 14H2ZM2 18H13L20 30H9ZM23 2H30L34 9L30 16H19L26 28H22L15 16Z" fill="currentColor"></path></svg>BaireDon <em>Labs</em></a><nav><a href="/ko/about/">소개</a><a href="/ko/projects/">프로젝트</a><a href="/ko/models/">모델</a><a href="/ko/benchmarks/">벤치마크</a><a href="/ko/research/">연구</a><a class="ext" href="https://github.com/yunjingyu" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a></nav><a aria-label="Switch to English" class="lang" href="/">EN<i>/</i><b>한국어</b></a></header>
+<main id="content"><section class="cover"><div class="headline"><div><div class="eyebrow">로컬 AI · 연구 성과</div><h1>BaireDon Labs</h1></div>
+</div>
+<article class="run" data-clips='[{"file": "q-json-ko", "label": "구조화 출력", "speed": "577.7"}, {"file": "q-chat-ko", "label": "실채팅", "speed": "286.9"}]'>
+<div class="player"><video aria-label="Qwen4 35B-A3B · 구조화 출력" controls="" muted="" playsinline="" poster="/media/q-json-ko.jpg" preload="metadata" src="/media/q-json-ko.mp4"></video>
+<button aria-label="영상 확대" class="expand"><svg fill="none" height="18" stroke="currentColor" stroke-width="1.6" viewbox="0 0 20 20" width="18"><path d="M2 8V2h6M12 2h6v6M18 12v6h-6M8 18H2v-6"></path></svg></button></div>
+<div class="reading"><div class="titleline"><h2><a href="/ko/models/qwen4/">Qwen4 35B-A3B <span>↗</span></a></h2><span class="mono">QB2 R8</span></div>
+<div class="big"><span class="value">577.7</span> <small>tok/s</small></div>
+<div class="measure"><div class="modes"><button aria-pressed="true" data-clip="0">구조화 출력</button><button aria-pressed="false" data-clip="1">실채팅</button></div><span class="mono">Ogre16</span></div></div></article><article class="run" data-clips='[{"file": "m-replay", "label": "추론 포함 채팅", "speed": "119"}]'>
+<div class="player"><video aria-label="Mistral 5 Nano · 추론 포함 채팅" controls="" muted="" playsinline="" poster="/media/m-replay.jpg" preload="metadata" src="/media/m-replay.mp4"></video>
+<button aria-label="영상 확대" class="expand"><svg fill="none" height="18" stroke="currentColor" stroke-width="1.6" viewbox="0 0 20 20" width="18"><path d="M2 8V2h6M12 2h6v6M18 12v6h-6M8 18H2v-6"></path></svg></button></div>
+<div class="reading"><div class="titleline"><h2><a href="/ko/models/mistral-5-nano/">Mistral 5 Nano <span>↗</span></a></h2><span class="mono">MXFP4</span></div>
+<div class="big"><span class="value">119.9</span> <small>tok/s</small></div>
+<div class="measure"><span class="single">추론 포함 채팅</span><span class="mono">Basalt Ogre</span></div></div></article>
+<div class="under"><span>평균 생성 속도 · 1배속 재생</span><a class="more" href="/ko/benchmarks/">벤치마크 비교 <span aria-hidden="true">→</span></a></div></section>
+
+<section><div class="sectionhead"><h2>연구 노트</h2><a class="more" href="/ko/research/">연구 전체 <span aria-hidden="true">→</span></a></div><div class="links"><a href="/ko/research/offload/"><strong>Basalt Ogre</strong><span>Mistral 5 Nano 실시간 채팅 119.9 tok/s</span><b aria-hidden="true">↗</b></a><a href="/ko/research/mtp/"><strong>RiT-MTP</strong><span>Qwen4 기본 MTP와 RiT-MTP 생성 속도</span><b aria-hidden="true">↗</b></a><a href="/ko/research/kv/"><strong>RiT-KV</strong><span>코딩 세션에서 활성 KV 행 45.83% 절감</span><b aria-hidden="true">↗</b></a><a href="/ko/research/qb2/"><strong>QB2</strong><span>Qwen4 모델 크기별 품질</span><b aria-hidden="true">↗</b></a></div></section>
+<section><div class="sectionhead"><h2>모델 라이브러리</h2><a class="more" href="/ko/models/">전체 모델 <span aria-hidden="true">→</span></a></div><div class="library"><a href="/ko/models/qwen4/"><span class="mono">QB2 R8 · NVFP4</span><strong>Qwen4 35B-A3B</strong><span>Basalt + GGUF</span><b>↗</b></a><a href="/ko/models/qwen4-unbound/"><span class="mono">QB2 · NVFP4</span><strong>Qwen4 35B-A3B Unbound</strong><span>Basalt + GGUF</span><b>↗</b></a><a href="/ko/models/gemma-4/"><span class="mono">QB-RoleMix</span><strong>Gemma 4 26B-A4B</strong><span>GGUF · 15.39 GB</span><b>↗</b></a><a href="/ko/models/plamo-3/"><span class="mono">QB-Mix</span><strong>PLaMo 3 Translate 31B</strong><span>GGUF · 20.17 GB</span><b>↗</b></a></div></section></main>
+<footer><a class="brand" href="/ko/"><svg aria-hidden="true" height="29" viewbox="0 0 36 32" width="32"><path d="M9 2H20L13 14H2ZM2 18H13L20 30H9ZM23 2H30L34 9L30 16H19L26 28H22L15 16Z" fill="currentColor"></path></svg>BaireDon <em>Labs</em></a><div><a class="ext" href="https://github.com/yunjingyu" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a><a class="ext" href="https://huggingface.co/BaireDon" rel="noopener noreferrer" target="_blank">Hugging Face <span aria-hidden="true">↗</span></a><a href="#">맨 위 ↑</a></div></footer></div></body></html>
