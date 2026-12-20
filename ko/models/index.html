@@ -1,11 +1,25 @@
-<!DOCTYPE html>
-
-<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>모델 · BaireDon Labs</title><meta content="직접 양자화한 모델과 실측 기록을 모았다. 공개한 가중치는 Hugging Face에서 받을 수 있다." name="description"/>
-<link href="/mark.svg" rel="icon" type="image/svg+xml"/><link href="/models/" hreflang="en" rel="alternate"/><link href="/ko/models/" hreflang="ko" rel="alternate"/>
-<link as="font" crossorigin="" href="/fonts/source-serif-4.woff2" rel="preload" type="font/woff2"/>
-<link href="/style.css" rel="stylesheet"/><script defer="" src="/ui.js"></script></head>
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모델 라이브러리 · BaireDon Labs</title><meta name="description" content="모델별 생성 속도와 파일 크기, 원본 대비 품질을 비교합니다. 상세 페이지에서 측정 자료와 배포 파일을 확인할 수 있습니다.">
+<link rel="icon" type="image/svg+xml" href="/mark.svg"><link rel="alternate" hreflang="en" href="/models/"><link rel="alternate" hreflang="ko" href="/ko/models/">
+<link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=sheet-1"><script defer src="/ui.js?v=sheet-1"></script></head>
 <body><a class="skip" href="#content">본문 바로가기</a><div class="wrap">
-<header><a class="brand" href="/ko/"><svg aria-hidden="true" height="29" viewbox="0 0 36 32" width="32"><path d="M9 2H20L13 14H2ZM2 18H13L20 30H9ZM23 2H30L34 9L30 16H19L26 28H22L15 16Z" fill="currentColor"></path></svg>BaireDon <em>Labs</em></a><nav><a href="/ko/about/">소개</a><a href="/ko/projects/">프로젝트</a><a aria-current="page" href="/ko/models/">모델</a><a href="/ko/benchmarks/">벤치마크</a><a href="/ko/research/">연구</a><a class="ext" href="https://github.com/yunjingyu" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a></nav><a aria-label="Switch to English" class="lang" href="/models/">EN<i>/</i><b>한국어</b></a></header>
-<main id="content"><div class="intro"><div class="eyebrow">BaireDon / 라이브러리</div><h1>모델</h1><p>직접 양자화한 모델과 실측 기록을 모았다. 공개한 가중치는 Hugging Face에서 받을 수 있다.</p></div><div class="library"><a href="/ko/models/qwen4/"><span class="mono">QB2 R8 · NVFP4</span><strong>Qwen4 35B-A3B</strong><span>Basalt + GGUF</span><b>↗</b></a><a href="/ko/models/mistral-5-nano/"><span class="mono">MXFP4 · 4.38 bpw</span><strong>Mistral 5 Nano</strong><span>미공개 빌드</span><b>↗</b></a><a href="/ko/models/qwen4-unbound/"><span class="mono">QB2 · NVFP4</span><strong>Qwen4 35B-A3B Unbound</strong><span>Basalt + GGUF</span><b>↗</b></a><a href="/ko/models/gemma-4/"><span class="mono">QB-RoleMix</span><strong>Gemma 4 26B-A4B</strong><span>GGUF · 15.39 GB</span><b>↗</b></a><a href="/ko/models/plamo-3/"><span class="mono">QB-Mix</span><strong>PLaMo 3 Translate 31B</strong><span>GGUF · 20.17 GB</span><b>↗</b></a></div><div class="under"><a class="ext" href="https://huggingface.co/BaireDon" rel="noopener noreferrer" target="_blank">Hugging Face 전체 공개본 <span aria-hidden="true">↗</span></a></div></main>
-<footer><a class="brand" href="/ko/"><svg aria-hidden="true" height="29" viewbox="0 0 36 32" width="32"><path d="M9 2H20L13 14H2ZM2 18H13L20 30H9ZM23 2H30L34 9L30 16H19L26 28H22L15 16Z" fill="currentColor"></path></svg>BaireDon <em>Labs</em></a><div><a class="ext" href="https://github.com/yunjingyu" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a><a class="ext" href="https://huggingface.co/BaireDon" rel="noopener noreferrer" target="_blank">Hugging Face <span aria-hidden="true">↗</span></a><a href="#">맨 위 ↑</a></div></footer></div></body></html>
+<header><a href="/ko/" class="brand"><svg viewBox="0 0 36 32" width="32" height="29" aria-hidden="true"><path fill="currentColor" d="M9 2H20L13 14H2ZM2 18H13L20 30H9ZM23 2H30L34 9L30 16H19L26 28H22L15 16Z"/></svg>BaireDon <em>Labs</em></a><nav><a href="/ko/about/">소개</a><a href="/ko/projects/">프로젝트</a><a href="/ko/models/" aria-current="page">모델</a><a href="/ko/benchmarks/">벤치마크</a><a href="/ko/research/">연구</a><a class="ext" href="https://github.com/yunjingyu" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav><a class="lang" href="/models/" aria-label="Switch to English">EN<i>/</i><b>한국어</b></a></header>
+<main id="content"><div class="sheet-head"><h1>모델 라이브러리</h1><a class="more" href="/ko/benchmarks/">속도 비교 <span aria-hidden="true">→</span></a></div><div class="catalog"><a class="model-entry" href="/ko/models/qwen4/">
+        <div><h2>Qwen4 35B-A3B</h2><small>QB2 R8 · NVFP4 · Basalt + GGUF</small></div>
+        <p>Unsloth Q4의 141에서 166 tok/s로 빨라졌습니다. IQ3와 속도는 비슷하고 KLD는 60.6% 개선됐습니다.</p><div class="edge"><strong>+17.4%</strong><span>Unsloth Q4 대비</span></div>
+        <span aria-hidden="true">↗</span></a><a class="model-entry" href="/ko/models/mistral-5-nano/">
+        <div><h2>Mistral 5 Nano</h2><small>MXFP4 · 4.38 bpw · 미공개 빌드</small></div>
+        <p>14,852토큰을 읽은 뒤 생성 속도가 Basalt 초기 이식판의 33.2에서 Ogre의 93.1 tok/s로 올랐습니다.</p><div class="edge"><strong>2.80×</strong><span>장문 입력 후 생성</span></div>
+        <span aria-hidden="true">↗</span></a><a class="model-entry" href="/ko/models/qwen4-unbound/">
+        <div><h2>Qwen4 35B-A3B Unbound</h2><small>QB2 · NVFP4 · Basalt + GGUF</small></div>
+        <p>Basalt-Ampere에서 긴 입력을 초당 4,137토큰씩 읽었습니다. 공식 Qwen4 팩은 3,407토큰입니다.</p><div class="edge"><strong>+21.4%</strong><span>64K 프리필</span></div>
+        <span aria-hidden="true">↗</span></a><a class="model-entry" href="/ko/models/gemma-4/">
+        <div><h2>Gemma 4 26B-A4B</h2><small>QB-RoleMix · GGUF · 15.39 GB</small></div>
+        <p>IFEval 50문항 평균이 균일 Q4의 39.11에서 39.95 tok/s로 올랐고, 통과한 문항도 41개에서 44개로 늘었습니다.</p><div class="edge"><strong>+2.2%</strong><span>Q4 대비 평균 속도</span></div>
+        <span aria-hidden="true">↗</span></a><a class="model-entry" href="/ko/models/plamo-3/">
+        <div><h2>PLaMo 3 Translate 31B</h2><small>QB-Mix · GGUF · 20.17 GB</small></div>
+        <p>한·러 번역에서 원본과 같은 토큰을 고른 비율이 공식 Q4의 86.3%에서 QB-Mix의 89.9%로 올랐습니다.</p><div class="edge"><strong>51.0%</strong><span>KLD 개선</span></div>
+        <span aria-hidden="true">↗</span></a></div><div class="under"><a class="ext" href="https://huggingface.co/BaireDon" target="_blank" rel="noopener noreferrer">Hugging Face 전체 공개본 <span aria-hidden="true">↗</span></a></div></main>
+<footer><a href="/ko/" class="brand"><svg viewBox="0 0 36 32" width="32" height="29" aria-hidden="true"><path fill="currentColor" d="M9 2H20L13 14H2ZM2 18H13L20 30H9ZM23 2H30L34 9L30 16H19L26 28H22L15 16Z"/></svg>BaireDon <em>Labs</em></a><div><a class="ext" href="https://github.com/yunjingyu" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="ext" href="https://huggingface.co/BaireDon" target="_blank" rel="noopener noreferrer">Hugging Face <span aria-hidden="true">↗</span></a><a href="#">맨 위 ↑</a></div></footer></div></body></html>
